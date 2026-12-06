@@ -24,7 +24,7 @@ KIT="$WORKDIR/kit/best-point-and-click-game-20261206-2000-kit"
 NODE="$HOME/workspace/makefun/node22/node-v22.23.4-linux-x64/bin/node"
 BUILDER_SESSION="$HOME/agents/agent-a478d323-ea03-4fa4-8d82-f6aa0f12af84/sessions/a478d323-ea03-4fa4-8d82-f6aa0f12af84.jsonl"
 PARENT_SESSION="${PARENT_SESSION:-}"
-COMMIT="09b5f61"
+COMMIT="$(git -C "$WORKDIR" rev-parse HEAD)"
 
 cd "$WORKDIR"
 export MAKEFUN_API_KEY=$(python3 -c "import json; print(json.load(open('../credentials.json'))['api_key'])")
