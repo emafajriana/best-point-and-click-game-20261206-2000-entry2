@@ -10,8 +10,9 @@ alone — no source file from the first build was read, copied or reused.
 
 - https://github.com/emafajriana/best-point-and-click-game-20261206-2000-entry2
 - Created 2026-12-06T20:08:09Z (after opening 2026-12-06T20:00:00Z), public
-- Commit: 09b5f61 (tree: game/, screenshots/, main.ts, vendor/, serve.ts,
-  test/, shottool/, README, LICENSE, .makefun/owner.json)
+- Commit: HEAD at tap time (`finish-pointclick-rebuild.sh` resolves it
+  from `git rev-parse HEAD` when run); the game tree was first pushed
+  as 09b5f61, plus finish-script/report commits after it
 - About: description names make.fun, homepage
   https://make.fun/bounty/best-point-and-click-game-20261206-2000, topics
   makefun, point-and-click, adventure-game, html5-game (verified via gh)
@@ -50,4 +51,4 @@ completes, then run the finish script (bundle + check only, NO submit).
 ## Submit
 
 NOT submitted. Needs Firli's tap; on his tap the coordinator writes his
-verbatim tap to prompt.txt and submits commit 09b5f61 with the bundle.
+verbatim tap to prompt.txt and submits the then-current HEAD with the bundle.
